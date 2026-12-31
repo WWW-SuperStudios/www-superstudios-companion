@@ -5,13 +5,13 @@ struct AppIcon: View {
     ZStack {
       RoundedRectangle(cornerRadius: 200, style: .continuous).fill(
         .linearGradient(
-          colors: [Color(red: 0.22, green: 0.17, blue: 0.09), .black], startPoint: .topLeading,
+          colors: [Color(red: 0.13, green: 0.1, blue: 0.06), .ink], startPoint: .topLeading,
           endPoint: .bottomTrailing)
       )
       .overlay(
         RoundedRectangle(cornerRadius: 200, style: .continuous).stroke(
           Color.gold.opacity(0.5), lineWidth: 5))
-      Emblem().padding(8)
+      Emblem().padding(44)
     }.padding(94).frame(width: 1024, height: 1024)
   }
 }

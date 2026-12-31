@@ -248,8 +248,8 @@ struct Island: View {
 
   var settings: some View {
     VStack(spacing: 12) {
-      Text("Interfusion Companion").font(.title2.bold())
-      Text("WWW SuperStudios  ·  Free and open source").foregroundStyle(Color.gold)
+      Text("WWW SuperStudios Companion").font(.title2.bold())
+      Text("Free and open source").foregroundStyle(Color.gold)
       HStack {
         Button("Open audio…") {
           desk.page = .home

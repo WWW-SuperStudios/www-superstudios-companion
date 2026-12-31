@@ -10,7 +10,7 @@ final class CompanionApp: NSObject, NSApplicationDelegate {
     app.setActivationPolicy(.accessory)
     if CommandLine.arguments.dropFirst().first == "--artwork" {
       guard CommandLine.arguments.count == 3 else {
-        throw MediaProblem("Usage: InterfusionCompanion [--artwork NEW_DIRECTORY]")
+        throw MediaProblem("Usage: SuperStudiosCompanion [--artwork NEW_DIRECTORY]")
       }
       try Artwork.export(URL(fileURLWithPath: CommandLine.arguments[2]))
       return
@@ -182,7 +182,7 @@ final class IslandWindow: NSPanel {
         action: #selector(pin), keyEquivalent: ""
       ).target = self
       menu.addItem(
-        withTitle: "Quit Interfusion Companion", action: #selector(NSApplication.terminate(_:)),
+        withTitle: "Quit WWW SuperStudios Companion", action: #selector(NSApplication.terminate(_:)),
         keyEquivalent: "q")
       if let contentView { NSMenu.popUpContextMenu(menu, with: event, for: contentView) }
       track()

@@ -1,25 +1,31 @@
-# Interfusion Companion
+# WWW SuperStudios Companion
 
 A free, native Mac utility that tucks a player, a calendar and a handful of small tools into the space around the camera. Hover to open it. Move away and it folds back up. Works on displays without a notch, too.
 
 <img src="Docs/home.png" width="536" alt="Example player and day planner in the expanded black and gold panel">
 
-No Companion account, pairing, purchase or background server. SwiftUI and AppKit, with no third-party package dependencies. [MIT licensed](LICENSE). Fork it and make it yours.
+No Companion account, pairing, purchase or background server. SwiftUI and AppKit, with no third-party package dependencies. [MIT licensed](LICENSE). Fork it and make it yours, under your own name and mark: see [Name and mark](#name-and-mark).
 
 ## Build and open
 
 Use macOS 14 or later with Xcode 16 or newer and a Swift 6 toolchain. From a terminal on your Mac, run
 
 ```sh
-git clone https://github.com/WWW-SuperStudios/interfusion-companion.git
-cd interfusion-companion
+git clone https://github.com/WWW-SuperStudios/www-superstudios-companion.git
+cd www-superstudios-companion
 make app
-open ".build/Interfusion Companion.app"
+open ".build/WWW SuperStudios Companion.app"
 ```
 
 This builds for your Mac and signs the app locally. Use the app bundle for permission prompts. The raw Swift executable lacks the bundle's privacy descriptions. The build has no Developer ID signature or Apple notarization. You can copy the bundle to Applications. macOS may request permissions again after a rebuild.
 
-Look at the top center of the built-in display. The compact panel adds about 32 points on each side of the camera area. On a display without a cutout, it sits just below the menu bar. Open by hovering or clicking. Right-click the top strip for **Keep open**, **Unpin** or **Quit**. The gold mark takes you home. The gear opens settings. There is no Dock icon.
+Look at the top center of the built-in display. The compact panel adds about 32 points on each side of the camera area. On a display without a cutout, it sits just below the menu bar. Open by hovering or clicking. Right-click the top strip for **Keep open**, **Unpin** or **Quit**. The trident takes you home. The gear opens settings. There is no Dock icon.
+
+### If you built Interfusion Companion
+
+This is the same app under a new name. Quit the old one first (right-click its top strip, then **Quit**), pull, run `make app` and open the new bundle. Then delete `Interfusion Companion.app` where you kept it.
+
+There is nothing to move: the app saves no settings. It keeps its identifier, so macOS treats it as the same app. macOS may ask for Calendar, Camera or Automation once more, as after any rebuild.
 
 ## What works
 
@@ -72,7 +78,11 @@ Codex session imports use `token_count` events with `last_token_usage.total_toke
 To export the same SwiftUI views offscreen with example data, pass a new or empty directory to the bundled executable. This path opens no panel and connects to no services.
 
 ```sh
-".build/Interfusion Companion.app/Contents/MacOS/InterfusionCompanion" --artwork .build/pictures
+".build/WWW SuperStudios Companion.app/Contents/MacOS/SuperStudiosCompanion" --artwork .build/pictures
 ```
 
 The images illustrate the interface. The initial build was compiled, locally signed and rendered on Apple silicon. Interactive behavior, device permissions and live service connections still need hands-on verification.
+
+## Name and mark
+
+The code is under the [MIT licence](LICENSE). The WWW SuperStudios name and the trident are reserved. You may say that your version is based on this one. Please give it its own name and mark if you publish it, and do not suggest that we made or endorse it.

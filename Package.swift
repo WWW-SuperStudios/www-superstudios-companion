@@ -2,8 +2,8 @@
 import PackageDescription
 
 let package = Package(
-  name: "InterfusionCompanion",
+  name: "SuperStudiosCompanion",
   platforms: [.macOS(.v14)],
-  products: [.executable(name: "InterfusionCompanion", targets: ["Companion"])],
+  products: [.executable(name: "SuperStudiosCompanion", targets: ["Companion"])],
   targets: [.executableTarget(name: "Companion")]
 )
